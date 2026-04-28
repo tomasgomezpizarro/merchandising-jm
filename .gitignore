@@ -1,0 +1,8 @@
+dist/
+__pycache__/
+*.pyc
+.env
+google-credentials.json
+.venv/
+venv/
+.cache/
