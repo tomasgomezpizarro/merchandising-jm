@@ -5,7 +5,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: "0 12 * * *"  # rebuild diario 12:00 UTC (catchea cambios en Drive)
+    - cron: "0 * * * *"  # rebuild cada hora (catchea cambios en Drive sin trigger manual)
 
 permissions:
   contents: read
